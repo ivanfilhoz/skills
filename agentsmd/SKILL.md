@@ -1,6 +1,6 @@
 ---
 name: agentsmd
-description: Create, update, and maintain a repository AGENTS.md instruction file using progressive disclosure. Use when asked to add or revise AGENTS.md, CLAUDE.md, agent instructions, repo guidance for coding agents, or to consolidate Claude/Codex/Cursor/Gemini instructions into an agent-agnostic source of truth.
+description: Create, update, or consolidate repository agent instructions in AGENTS.md using progressive disclosure. Use for AGENTS.md or CLAUDE.md maintenance. Suggest edits in third-party projects unless the user specifically requests them. Report every change.
 ---
 
 # AGENTS.md Maintainer
@@ -10,6 +10,14 @@ description: Create, update, and maintain a repository AGENTS.md instruction fil
 Create and maintain a small, accurate `AGENTS.md` that helps agents work in the current repository without wasting instruction budget. Treat `AGENTS.md` as the source of truth for agent instructions. Prefer direct loading; use agent-specific proxies only when compatibility requires them.
 
 This workflow follows the AGENTS.md guidance from https://www.aihero.dev/a-complete-guide-to-agents-md: keep the root file small, avoid stale structure dumps, move narrower rules into progressively disclosed files, and include only guidance that is relevant often enough to justify loading on every session.
+
+## Before editing
+
+Identify the project receiving the change. For a contribution, use the upstream project targeted by the fix or PR. Use the user's description and, when needed, inspect Git remotes or fork metadata. A local checkout, push access, or a fork under the user's account does not establish ownership of the upstream project.
+
+- For a project the user owns, personally or through their organization, make proactive updates when there is a concrete instruction worth recording.
+- For third-party projects or uncertain ownership, continue the original task with the instruction files as they are. Suggest a specific improvement in chat when useful. Only edit if the user explicitly requests that instruction change for this project or accepts the suggestion. A standing request to keep instructions current does not authorize an upstream edit.
+- Apply this decision before creating, editing, moving, or deleting root or nested instruction files, including proxies and linked guidance. For every authorized change, tell the user which files you intend to change and why before editing.
 
 ## Workflow
 
@@ -46,7 +54,7 @@ This workflow follows the AGENTS.md guidance from https://www.aihero.dev/a-compl
    - Re-read the final files for contradictions, broken links, stale paths, and commands that do not exist.
    - If you added or changed commands, run the smallest relevant verification command when practical.
    - Before finalizing proxy removal, verify direct loading in a fresh Claude Code session. File presence and version checks alone do not prove loading. If verification fails or cannot run, preserve or restore the import unless the project explicitly excludes the unverified environments from support. Report the verification result and any support limitation.
-   - Summarize what moved into root `AGENTS.md`, what moved into progressive docs, and any unresolved decisions.
+   - Review the diff and report every instruction file you changed in the final response. Give its path and describe what you added, revised, moved, or removed and why, including changes made alongside an unrelated fix. Distinguish suggestions from edits.
 
 ## Root AGENTS.md Shape
 
