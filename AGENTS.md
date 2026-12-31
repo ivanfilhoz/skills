@@ -10,6 +10,7 @@ This repository is a personal skills collection using the skills.sh `SKILL.md` f
 ## Working Conventions
 
 - Keep skills agent-agnostic unless the user explicitly asks for agent-specific metadata or integrations.
+- When adapting a private workflow for publication, use fictional examples and keep project-specific names, thread links, local paths, and operational records out of the skill.
 - Prefer concise procedural guidance over broad advice, and use progressively disclosed references only when a skill needs more detail.
 - Keep this `AGENTS.md` file as the source of truth for repository instructions.
 - Maintain skill sources in their top-level folders; installed copies are not the editing source.
