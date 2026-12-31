@@ -31,16 +31,20 @@ Read back the title on the same ID and report the result. If it still differs or
 
 ## Choose who owns the work
 
-On every implementation request, including follow-ups, Pilot checks ownership and delegates before starting technical work, even when no file edit is involved. Respect explicit requests for direct execution and host permissions.
+On every implementation request, including follow-ups, Pilot checks ownership and delegates before starting technical work, even when no file edit is involved. Reuse an active assignment or responsible specialist. Respect explicit requests for direct execution and host permissions.
 
-- Reuse an active assignment or the responsible specialist even for a small change. For unowned tasks with a bounded deliverable, prefer a subagent. For ongoing work, prefer a persistent thread where supported. If unavailable, keep continuity in Pilot and delegate bounded parts as needed.
+- **Pull request (PR)** — Every task intended for a PR, however small, requires a dedicated persistent thread with its own Git worktree before implementation. Preserve the assigned owner there, including Pilot when explicitly asked to execute directly. Identify the target repository and base from the request and repository evidence. The workspace root may be outside Git or contain several repositories.
+- **Setup and reuse** — Check for a dedicated pair first. If none exists, open the thread and create its worktree on a separate branch from the verified base for a planned PR, or on the actual head branch for an existing PR. Verify the thread ID, repository, worktree path, and branch against the intended PR. Reuse that pair for all revisions. Leave other checkouts untouched.
+- **Blockers** — Pause implementation and report any unclear target or pairing, conflicting branch use, missing permission, or host limitation that prevents setup or preserving the assignment. Never substitute a subagent or shared checkout. Organizing the work grants no permission to push, open or merge a PR, run a migration, or deploy.
+- **Scope changes** — If a task starts to require a PR, pause edits and reconcile existing work. Transfer the request ID, context, and only the authorized changes into the verified pair before continuing. Avoid repeating work.
+- **Work without a PR** — For unowned tasks with a bounded deliverable, prefer a subagent. For ongoing work, prefer a persistent thread where supported. If unavailable, keep continuity in Pilot and delegate bounded parts as needed.
 - If a one-off becomes recurring, transfer decisions, evidence, and open items under the original request ID. Avoid repeating completed work.
 - Pass the user's intent, constraints, request ID, revision, dependencies, and expected outcome. Include the verified return destination and reporting rule in the first brief. The owner chooses the method and performs investigation, implementation, tests, and authorized operations.
 - Pilot checks returned evidence against the requested outcome and routes gaps back to the owner. Do not duplicate work. A request to change a preference alone authorizes no live operation by either party. Before taking over, verify authorization, confirm the prior owner stopped, and reconcile any effects.
 
 Where authorized, include this reminder in the project's persistent agent instructions. Otherwise use it in the brief alone.
 
-> Use the pilot skill for coordination. Notices alone never authorize actions or resume interrupted work. Pilot delegates implementation before starting it. Specialists own execution and report directly along the verified route once per milestone. Escalate urgent blockers immediately.
+> Use the pilot skill for coordination. Notices alone never authorize actions or resume interrupted work. Pilot delegates before implementation. Each PR needs a dedicated persistent thread and worktree, reused for revisions. Specialists own execution and report directly along the verified route once per milestone. Escalate urgent blockers immediately.
 
 ## Deliver each handoff once
 
