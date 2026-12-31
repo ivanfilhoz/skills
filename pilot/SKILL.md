@@ -37,7 +37,7 @@ Use the route that fits the chosen owner and the host's permissions. Check histo
 
 1. **Subagent** — Use the host's automatic return when available. Include the summary there once. Reuse the child ID for follow-ups on the same task when supported.
 2. **Native messaging** — Address the verified specialist thread or Pilot directly when both sessions support it.
-3. **Shared state** — If both sides can access the same private record, leave the brief or report there for the recipient's next turn. Check pending entries when starting or resuming work. A saved entry is pending until the recipient acknowledges it. It cannot wake another session.
+3. **Shared state** — Leave the brief or report in a private record both sides can access. Check pending entries when starting or resuming work. A saved entry cannot wake another session and remains pending until acknowledged. Without active notifications or monitoring, tell the user which recipient session to resume. Skip this reminder if already given for the same pending handoff.
 4. **No route** — Show a concise, unsent brief for manual relay. Keep delivery pending and continue independent work.
 
 Use the project's existing record format. Otherwise keep `roster.md`, `status.md`, and `requests/<id>/` under `Pilot/` in the agreed private workspace. Pilot alone maintains the roster and consolidated status. Each writer adds separate, uniquely named request entries. Include request ID, revision, sender, recipient, timestamp, state, decision or result, evidence, and next action as applicable. Reconcile entries against the latest revision before acting.
