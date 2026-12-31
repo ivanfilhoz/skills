@@ -33,10 +33,10 @@ Respect the user's choice and existing responsibilities. When delegating, consid
 
 ## Deliver each handoff once
 
-- **Between threads** — Use the host's native direct messages when supported and authorized. Pilot sends briefs, decisions, and corrections to the verified specialist thread. Specialists send questions, blockers, and milestone reports directly to the verified Pilot thread.
+- **Between threads** — Use the host's native direct messages when supported and authorized. Pilot sends briefs, decisions, and corrections to the verified specialist thread. For each correction, keep the request ID and assign a new revision. Specialists send questions, blockers, and milestone reports directly to the verified Pilot thread.
 - **Subagents** — Use the host's automatic return when available. Include the summary there once and skip a separate message. Reuse the child ID for follow-ups on the same task when supported.
 - **Unavailable or unauthorized route** — Tell the user in the current conversation who could not be reached and show a brief pending summary. Keep the handoff pending and continue independent work. Never use notes, files, or shared records to deliver, queue, or copy reports.
-- **Uncertain delivery** — After a queue notice or timeout, check thread history or a matching reply by request ID, revision, and milestone. If already received, stop. If delivery is still uncertain, flag it locally without resending. Retry only after confirming non-delivery and that the request still stands.
+- **Uncertain delivery** — After a queue notice or timeout, check thread history or replies for the exact handoff by request ID, revision, and milestone. A reply to an earlier revision cannot confirm a correction. Stop once receipt is confirmed. If delivery is still uncertain, flag it locally without resending. Retry only after confirming non-delivery and that the request still stands.
 
 ## Specialist reports
 
