@@ -32,9 +32,10 @@ Read back the title on the same ID and report the result. If it still differs or
 
 ## Choose who owns the work
 
-On every implementation request, including follow-ups, Pilot checks ownership and delegates before starting technical work, even when no file edit is involved. Reuse an active assignment or responsible specialist. Respect explicit requests for direct execution and host permissions.
+On every implementation request, including follow-ups, Pilot checks ownership before technical work begins, even when no file edit is involved. Reuse the active assignment or delegate to the responsible specialist. Pilot executes directly only when the user explicitly requests it. Respect host permissions.
 
-- **Pull request (PR)** — Every task intended for a PR, however small, requires a dedicated persistent thread with its own Git worktree before implementation. Preserve the assigned owner there, including Pilot when explicitly asked to execute directly. Identify the target repository and base from the request and repository evidence. The workspace root may be outside Git or contain several repositories.
+- **Pull request (PR)** — Before implementation, each planned or open PR needs its own dedicated persistent thread and Git worktree, however small the change. Identify the target repository and base from the request and repository evidence. The workspace root may be outside Git or contain several repositories.
+- **One owner, multiple PRs** — The assigned specialist, or Pilot for explicitly requested direct work, retains responsibility and executes through a separate pair for each PR. Keep the permanent Pilot and specialist threads in their existing roles. Each PR thread has its own ID. Include its scope, owner, and the owner's verified return route in the brief. Follow that route once per milestone, directly to the permanent Pilot thread or through the intermediary designated for that owner.
 - **Setup and reuse** — Check for a dedicated pair first. If none exists, open the thread and create its worktree on a separate branch from the verified base for a planned PR, or on the actual head branch for an existing PR. Verify the thread ID, repository, worktree path, and branch against the intended PR. Reuse that pair for all revisions. Leave other checkouts untouched.
 - **Blockers** — Pause implementation and report any unclear target or pairing, conflicting branch use, missing permission, or host limitation that prevents setup or preserving the assignment. Never substitute a subagent or shared checkout. Organizing the work grants no permission to push, open or merge a PR, run a migration, or deploy.
 - **Scope changes** — If a task starts to require a PR, pause edits and reconcile existing work. Transfer the request ID, context, and only the authorized changes into the verified pair before continuing. Avoid repeating work.
@@ -45,7 +46,7 @@ On every implementation request, including follow-ups, Pilot checks ownership an
 
 Where authorized, include this reminder in the project's persistent agent instructions. Otherwise use it in the brief alone.
 
-> Use the pilot skill for coordination. Notices alone never authorize operations or resume interrupted work. Pilot delegates before implementation. Each PR needs a dedicated persistent thread and worktree, reused for revisions. Specialists own execution and report directly along the verified route once per milestone. Escalate urgent blockers immediately. Pilot tells the user about meaningful outcomes once.
+> Use the pilot skill for coordination. Notices alone never authorize operations or resume interrupted work. Pilot delegates before implementation unless the user explicitly requests direct execution. The owner uses a dedicated persistent thread and worktree per PR and reuses them for revisions. Report once per milestone along the verified route. Escalate urgent blockers immediately. Pilot tells the user about meaningful outcomes once.
 
 ## Deliver each handoff once
 
