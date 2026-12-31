@@ -6,6 +6,7 @@ This repository is a personal skills collection using the skills.sh `SKILL.md` f
 
 - Each skill lives in a top-level folder named after the skill and contains a `SKILL.md` file with `name` and `description` frontmatter.
 - Use `npx skills init <skill-name>` when creating new skills if network access is available, then edit the generated `SKILL.md`.
+- When adding or renaming a skill, update the catalog in `README.md` and verify discovery with `npx skills add . --list`.
 
 ## Working Conventions
 

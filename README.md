@@ -9,6 +9,7 @@ Each skill lives in a top-level folder and contains a `SKILL.md` file with `name
 ## Skills
 
 - [agentsmd](agentsmd/SKILL.md): Create, update, and maintain `AGENTS.md` as the source of truth for repository agent instructions. Prefer native loading and retain a `CLAUDE.md` import only when compatibility requires it.
+- [coderabbit-oss](coderabbit-oss/SKILL.md): Follow a CodeRabbit PR review through free-tier cooldowns, batch fixes, discuss disputed findings, and verify review coverage of the final commit.
 
 ## Usage
 
