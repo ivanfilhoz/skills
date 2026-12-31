@@ -11,6 +11,8 @@ For a status request, inspect and report only. For an authorized review loop, co
 
 Read the project's PR rules. Confirm the target repository, PR, base, head SHA and CodeRabbit integration. Flag a missing or disabled integration. A missing configuration file alone is inconclusive.
 
+Verify the installed bot's mention handle from its PR comments or integration settings. Substitute that handle for `@coderabbitai` throughout, including quota queries, review requests and replies.
+
 For an existing PR, inspect the current round before pushing. For new work, finish the complete patch, tests, required checks and any independent pre-commit review locally. Consolidate validated changes into one push. Open new PRs ready for review unless instructed otherwise. Opening a PR or pushing to it can start a review automatically.
 
 When several PRs share the author's allowance, prioritize the release or dependency that unblocks the others. Confirm acceptance and check remaining capacity before triggering the next review.
@@ -22,7 +24,8 @@ Refresh the PR state and full head SHA. Read the CodeRabbit check title and deta
 - **Queued or running** — Wait for completion. Avoid duplicate commands and pushes that could interrupt the run.
 - **No run for this head** — Allow time for automatic review to start. Check for pending requests, exclusions and remaining capacity before requesting review manually.
 - **Rate limited** — Follow the cooldown procedure below. A green or neutral `Review rate limited` check can coexist with an earlier approval.
-- **Skipped, paused, cancelled or failed** — Inspect the reason. Correct the cause within scope or report the blocker. Respect intentional exclusions and pauses.
+- **Skipped, paused or cancelled** — Inspect the reason. Correct the cause within scope or report the blocker. Respect intentional exclusions and pauses.
+- **Failed** — Read the error and address any underlying cause within scope. For a transient failure on an unchanged head, follow the capacity and duplicate checks below, then retry once with `@coderabbitai full review`. An incremental request can skip a commit recorded as reviewed during the failed attempt. If the failure persists, report the error and run link.
 - **Completed** — Verify the reviewed SHA. When the bot exposes `final_review_risk_coverage`, check for `kind: reviewed` and compare `coveredCommitId` with the full head SHA. Otherwise use an explicit completed bot review tied to that commit. A check color, summary, request acknowledgement or older review alone cannot establish coverage. Investigate conflicting evidence before proceeding.
 
 ## Wait for included capacity
