@@ -32,7 +32,7 @@ Read back the title on the same ID and report the result. If it still differs or
 
 ## Choose who owns the work
 
-On every implementation request, including follow-ups, Pilot checks ownership before technical work begins, even when no file edit is involved. Reuse the active assignment or delegate to the responsible specialist. Pilot executes directly only when the user explicitly requests it. Respect host permissions.
+Pilot can check specialist replies and summarize current, verified evidence. Before any new investigation or implementation, including read-only research and follow-ups, verify who owns each part. Keep assigned work with its specialist, ask them for any missing or updated evidence, and delegate unassigned parts. Even exclusive access to a session does not transfer ownership. Pilot executes directly only when the user explicitly requests it. Respect host permissions.
 
 - **Pull request (PR)** — Before implementation, each planned or open PR needs its own dedicated persistent thread and Git worktree, however small the change. Identify the target repository and base from the request and repository evidence. The workspace root may be outside Git or contain several repositories.
 - **One owner, multiple PRs** — The assigned specialist, or Pilot for explicitly requested direct work, retains responsibility and executes through a separate pair for each PR. Keep the permanent Pilot and specialist threads in their existing roles. Each PR thread has its own ID. Include its scope, owner, and the owner's verified return route in the brief. Follow that route once per milestone, directly to the permanent Pilot thread or through the intermediary designated for that owner.
@@ -47,7 +47,7 @@ On every implementation request, including follow-ups, Pilot checks ownership be
 
 Where authorized, include this reminder in the project's persistent agent instructions. Otherwise use it in the brief alone.
 
-> Use the pilot skill for coordination. Notices alone never authorize operations or resume interrupted work. Pilot delegates before implementation unless the user explicitly requests direct execution. The owner uses a dedicated persistent thread and worktree per PR and reuses them for revisions. Report once per milestone along the verified route. Escalate urgent blockers immediately. Pilot tells the user about meaningful outcomes once.
+> Use the pilot skill for coordination. Notices alone never authorize operations or resume interrupted work. Pilot can summarize current, verified replies. Before any investigation or implementation, including read-only work and follow-ups, check who owns each part. Return gaps to the assigned specialist and delegate unassigned parts. Session access does not transfer ownership. Pilot executes directly only at the user's explicit request and within host permissions. The owner uses a dedicated persistent thread and worktree per PR and reuses them for revisions. Report once per milestone along the verified route. Escalate urgent blockers immediately. Pilot tells the user about meaningful outcomes once.
 
 ## Deliver each handoff once
 
