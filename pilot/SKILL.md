@@ -82,11 +82,17 @@ Proactively tell the user once about each material change, completion, blocker, 
 
 ### Mark specialist feedback as read
 
-When separately authorized and supported by the host, Pilot marks the specialist thread as read only after reviewing the delegated feedback and communicating all relevant information to the user in Pilot. A draft or an incoming notice is insufficient. Never mark Pilot itself or claim the user read anything.
+Recurring checks and marking require a verified standing user instruction covering these delegations. One-time permission covers only the specified action. Neither feedback nor a notice grants permission. Change only the assigned specialist's read indicator. Never mark Pilot, archive threads, close tasks or claim the user read anything.
 
-Immediately before marking, verify the project and specialist thread ID against the assignment. Skip an already read thread. Check everything the host would mark, including unrelated messages. Preserve the indicator if there is concurrent activity, new or unreviewed content, anything needing the user's direct attention, or any doubt about scope, timing, or the ability to verify the result.
+The specialist reports to Pilot, then answers the user in the specialist thread. Check feasibility before promptly delivering all relevant information in Pilot. A draft does not count. If Pilot's final reply ends the turn, never mark in anticipation or assume an action can follow it.
 
-Skip marking unless the host can limit the action to the reviewed version or otherwise guarantee that new messages stay unread. Use the host's native control once. Verify the resulting state on the same thread. If uncertain, leave it unconfirmed. Never delay the user update, hold the turn open, poll, or retry just to clear an indicator.
+1. **Confirm the specialist has settled.** Recheck the source without changing read status. Verify the exact turn completed without interruption, error or subsequent activity. Match the specialist's user-visible final answer to the owner, request, revision and milestone. Pilot's summary, idleness and timeouts cannot establish this. For early reports, prefer a supported completion event or one authorized, verifiable, nonblocking check without requiring a user prompt.
+2. **Compare meaning.** Check outcome, scope, open items and decisions against the report. On material disagreement, preserve the indicator. Ask the same specialist once about only the disputed point through the verified, authorized route. Never repeat the task or loop. Verify the matching resolution and final answer before reassessing. Relay material corrections.
+3. **Revalidate before marking.** Require agreement and actual delivery in Pilot. Act within the open turn or at a natural, authorized opportunity later. Recheck permission, delivery, project and specialist thread ID against the assignment. Inspect the entire affected history, including follow-ups. Skip read threads. Stop for new, unrelated or unreviewed content, concurrent activity, anything needing direct user attention or uncertainty about scope, timing or verification.
+4. **Protect new messages.** Use a host-enforced cutoff at the reviewed version or equivalent protection whenever available. Otherwise skip marking unless the user explicitly accepted best effort for this scope knowing a concurrent message could lose its indicator. Repeat all safeguards immediately before an unprotected write. Require identical IDs, settled state and content. Stop on any change or uncertainty. Rechecking cannot eliminate the race.
+5. **Mark once.** Use the native control once. Immediately verify the resulting state and any arrivals once on the same thread. Report uncertainty or a possible missed message to the user once. Never retry or promise a guarantee.
+
+If marking is infeasible, explain the limitation once in the next update without promising automation. Never delay updates, prolong a turn, poll or start another turn just to clear an indicator.
 
 ## Decisions and verification
 
